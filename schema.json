@@ -1,0 +1,84 @@
+{
+ "columns": [
+  {
+   "name": "submission_id",
+   "description": "Stable identifier: pathway plus submission number (and supplement)."
+  },
+  {
+   "name": "pathway",
+   "description": "510k or pma."
+  },
+  {
+   "name": "submission_number",
+   "description": "510(k) K-number or PMA number."
+  },
+  {
+   "name": "supplement_number",
+   "description": "PMA supplement number, null for originals and 510(k)."
+  },
+  {
+   "name": "applicant",
+   "description": "Applicant company."
+  },
+  {
+   "name": "city",
+   "description": "Applicant city."
+  },
+  {
+   "name": "state",
+   "description": "Applicant state, null if absent."
+  },
+  {
+   "name": "country_code",
+   "description": "Applicant country code (510(k) only)."
+  },
+  {
+   "name": "device_name",
+   "description": "Device or trade name."
+  },
+  {
+   "name": "generic_name",
+   "description": "Generic device type name."
+  },
+  {
+   "name": "product_code",
+   "description": "FDA three-letter product code."
+  },
+  {
+   "name": "device_class",
+   "description": "Device class (1, 2, 3; U unclassified, f/N other FDA values)."
+  },
+  {
+   "name": "regulation_number",
+   "description": "CFR regulation number."
+  },
+  {
+   "name": "medical_specialty",
+   "description": "Medical specialty / advisory committee."
+  },
+  {
+   "name": "decision_code",
+   "description": "FDA decision code."
+  },
+  {
+   "name": "decision_description",
+   "description": "Decision text (510(k) only)."
+  },
+  {
+   "name": "submission_type",
+   "description": "510(k) clearance type or PMA supplement type."
+  },
+  {
+   "name": "expedited_review",
+   "description": "Y or N, null if not stated."
+  },
+  {
+   "name": "date_received",
+   "description": "Date received, YYYY-MM-DD."
+  },
+  {
+   "name": "decision_date",
+   "description": "Decision date, YYYY-MM-DD."
+  }
+ ]
+}

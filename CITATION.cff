@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "FDA Device 510(k) & PMA: 233,950 clearances"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 233,950 US FDA medical device premarket submissions from openFDA: 176,529 510(k) clearances and 57,421 PMA approvals and supplements, with applicant company, device, product code, class, specialty, decision and dates. Embedded data, no scraping, pay per record."
+url: "https://apify.com/phonic_lily/fda-device-510k-and-pma"
+repository-code: "https://github.com/adminglobalcostdata/fda-device-510k-and-pma"
+date-released: 2026-11-22
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - fda
