@@ -81,3 +81,15 @@ GitHub's *Cite this repository* button reads [`CITATION.cff`](CITATION.cff).
 
 ## Feedback
 Found an error or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [FDA Recalls: 88,112 drug, food and device recalls](https://github.com/adminglobalcostdata/fda-product-recalls)
+- [FDA Drug NDC Directory: 138,262 US drug products](https://github.com/adminglobalcostdata/fda-drug-ndc-directory)
+- [France Medicines BDPM: 15,845 drugs, prices, generics](https://github.com/adminglobalcostdata/france-medicines-bdpm)
+- [France Product Recalls RappelConso: 19,216 notices](https://github.com/adminglobalcostdata/france-product-recalls-rappelconso)
+- [Canada Pesticide Products: 84,741 records, ARLA PPID](https://github.com/adminglobalcostdata/canada-pesticide-products)
+- [Canada Vehicle Recalls 1975-2026: 147,328 rows](https://github.com/adminglobalcostdata/canada-vehicle-recalls)
